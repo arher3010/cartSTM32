@@ -2,7 +2,7 @@
 STM32_KPK - Minimal SDK for STM32F103 bootloader + kernel skeleton
 =================================================================
 
-This archive contains a **starter project** with:
+This archive contains a **starter project** with: 
 - Bootloader skeleton (uses STM32Cube HAL; see notes)
 - Kernel skeleton (buildable with arm-none-eabi toolchain)
 - Packing script `pack_boot.py` to create `boot.stm1`
